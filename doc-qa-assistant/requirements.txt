@@ -1,0 +1,6 @@
+sentence-transformers>=3.0   # local embeddings (runs on PyTorch, free)
+google-genai>=1.0            # Gemini API, free tier key from aistudio.google.com
+pypdf>=4.0                   # read PDFs
+numpy>=1.26
+streamlit>=1.35              # simple web UI
+python-dotenv>=1.0           # loads your API key from .env

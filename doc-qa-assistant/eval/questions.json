@@ -1,0 +1,14 @@
+[
+  {
+    "question": "What does fairness mean in responsible AI?",
+    "expected_source": "sample_responsible_ai_notes.md"
+  },
+  {
+    "question": "Why should an AI system say I don't know?",
+    "expected_source": "sample_responsible_ai_notes.md"
+  },
+  {
+    "question": "What is the capital of Australia?",
+    "expected_source": null
+  }
+]
